@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Diego Souza Banner" width="100%" />
+  <img src="./banner.jpg" alt="Diego Souza Banner" width="100%" />
 
   <p style="margin-top: 15px;">
     <a href="mailto:diegosouzzzza37@gmail.com">
