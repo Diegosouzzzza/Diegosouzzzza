@@ -2,6 +2,9 @@
   <img src="./banner.jpg" alt="Diego Souza Banner" width="100%" />
 
   <p style="margin-top: 15px;">
+    <a href="https://diegoiot.com.br">
+      <img src="https://img.shields.io/badge/Site-diegoiot.com.br-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site" />
+    </a>
     <a href="mailto:diegosouzzzza37@gmail.com">
       <img src="https://img.shields.io/badge/Email-diegosouzzzza37%40gmail.com-0078D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
